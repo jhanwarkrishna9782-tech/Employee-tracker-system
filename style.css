@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    color: rgb(172, 219, 223);
+}
+
+.index-page {
+    background: url("/static/h.jpg") no-repeat center center/cover;
+}
+
+.student-page {
+    background: url("/static/m.jpg") no-repeat center center/cover;
+}
+
+.about-page {
+    background: url("/static/g.jpg") no-repeat center center/cover;
+}
+
+.bg-animation {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, #712010, #33071b, #104b53, #0e84b300);
+    background-size: 400% 400%;
+    animation: gradientMove 12s infinite;
+    z-index: -1;
+    opacity: 0.3;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: rgba(0,0,0,0.4);
+}
+
+nav a {
+    margin: 0 15px;
+    color: rgb(91, 17, 17);
+    text-decoration: none;
+}
+
+.welcome {
+    text-align: center;
+    padding: 50px;
+}
+
+.form-box {
+    width: 400px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(255255,255,0.1);
+    border-radius: 10px;
+}
+
+input {
+    width: 99%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #3a5261;
+    border: 90%;
+    color: rgb(49, 101, 68);
+}
+
+
+table {
+    width: 99%;
+    border-width: 50%;
+    background: rgb(71, 94, 129);
+}

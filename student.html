@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body class="student-page">
+
+<div class="bg-animation"></div>
+
+<div class="form-box">
+<h2>Enter Your Details</h2>
+
+<form action="/add" method="POST" enctype="multipart/form-data">
+
+<input type="text" name="name" placeholder="Name" required>
+<input type="text" name="branch" placeholder="Branch" required>
+<input type="text" name="skills" placeholder="Skills" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="tel" name="phone" placeholder="Phone" required>
+<input type="text" name="college" placeholder="College" required>
+<input type="text" name="year" placeholder="Year" required>
+
+<input type="file" name="resume" required>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
